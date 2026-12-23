@@ -14,7 +14,7 @@ public class Artist {
         } else{
             this.genre = genre; 
         }
-        if (debutYear >= 1990 && debutYear <= 2026){
+        if (debutYear >= 1900 && debutYear <= 2026){
             this.debutYear = debutYear;
         } else{
             this.debutYear = 0;
@@ -26,7 +26,7 @@ public class Artist {
     public int getDebutYear() { return debutYear; }
 
     public boolean isActiveIn(int year){
-        if (debutYear == 0 || year <= debutYear){
+        if (debutYear == 0 || year < debutYear){
             return false;
         } else{
             return true;

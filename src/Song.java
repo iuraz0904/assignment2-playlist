@@ -26,7 +26,7 @@ public class Song {
     }
 
     public String getTitle() { return title; }
-    public Artist getaaaArtist() { return artist; }
+    public Artist getArtist() { return artist; }
     public int getSeconds() { return seconds; }
     public int getPlays() { return plays; }
     public int getLikes() { return likes; }
